@@ -1,0 +1,33 @@
+# Launch through experiments/mlx_checkpointing/train.py to enable the patch.
+# These are initial quality-pilot settings, not an established optimum.
+model: ./qwen27b-mlx
+train: true
+data: ./mlx_data_v8_factonly
+adapter_path: ./adapters_v8_local_factonly
+fine_tune_type: lora
+optimizer: adamw
+iters: 2000  # MLX micro-batches: 2000 examples, 500 optimizer updates.
+batch_size: 1
+grad_accumulation_steps: 4
+num_layers: 8
+max_seq_length: 4096
+grad_checkpoint: true
+learning_rate: 2.0e-5
+lr_schedule:
+  name: cosine_decay
+  # This installed scheduler starts cosine at update index warmup+1 (26).
+  # Update indices 0..499: 499-26 = 473 decay steps to reach the final LR.
+  arguments: [2.0e-5, 473, 2.0e-6]
+  warmup: 25
+  warmup_init: 1.0e-6
+lora_parameters:
+  rank: 16
+  scale: 32.0
+  dropout: 0.0
+mask_prompt: true
+save_every: 500  # Every 125 optimizer updates, at accumulation boundaries.
+steps_per_report: 20
+steps_per_eval: 500
+val_batches: 64
+clear_cache_threshold: 0
+seed: 0

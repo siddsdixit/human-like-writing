@@ -1,0 +1,35 @@
+# One complete pass through 13,225 v8 training examples.
+# 13,224 is divisible by accumulation 4; one remainder example is omitted.
+# Launch only through experiments/mlx_checkpointing/train.py.
+model: ./qwen27b-mlx
+train: true
+data: ./mlx_data_v8_factonly
+adapter_path: ./adapters_v8_full_epoch
+fine_tune_type: lora
+optimizer: adamw
+iters: 13224
+batch_size: 1
+grad_accumulation_steps: 4
+num_layers: 8
+max_seq_length: 4096
+grad_checkpoint: true
+learning_rate: 2.0e-5
+lr_schedule:
+  name: cosine_decay
+  # 3,306 updates, indexed 0..3,305. After warmup joins at 166, cosine reaches
+  # its floor at index 3,305: 3,305 - 166 = 3,139 decay steps.
+  arguments: [2.0e-5, 3139, 2.0e-6]
+  warmup: 165
+  warmup_init: 1.0e-6
+lora_parameters:
+  rank: 16
+  scale: 32.0
+  dropout: 0.0
+mask_prompt: true
+# Eight checkpoints, each after 826 optimizer updates / 3,304 micro-batches.
+save_every: 1652
+steps_per_report: 20
+steps_per_eval: 1652
+val_batches: 64
+clear_cache_threshold: 0
+seed: 0

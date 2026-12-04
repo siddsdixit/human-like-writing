@@ -1,0 +1,21 @@
+model: ./qwen27b-mlx
+train: true
+data: ./experiments/mlx_checkpointing/data_v8_eager_longprobe_01
+adapter_path: ./experiments/mlx_checkpointing/adapters_v8_eager_longprobe_01
+fine_tune_type: lora
+optimizer: adamw
+iters: 4
+batch_size: 1
+grad_accumulation_steps: 4
+num_layers: 8
+max_seq_length: 4096
+grad_checkpoint: true
+learning_rate: 1.0e-6
+lora_parameters: {rank: 16, scale: 32.0, dropout: 0.0}
+mask_prompt: true
+save_every: 4
+steps_per_report: 1
+steps_per_eval: 4
+val_batches: 1
+clear_cache_threshold: 0
+seed: 1

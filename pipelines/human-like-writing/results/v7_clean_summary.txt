@@ -1,0 +1,10 @@
+V7 Cleaned Dataset
+==================
+
+Filter: Qwen judge (for 1K sample) + cheap signals (fact_support>=0.15, len_ratio<=2, clean ending)
+Total: 3360 of 24604 pairs (13.7%)
+From 2482 articles
+File: results/v7_cleaned_pairs.jsonl
+
+Cost to regenerate AI side: ~$2
+Training: A100 5–7h (~$7–8) or local 8–12h (~$1)

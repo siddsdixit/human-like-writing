@@ -1,0 +1,6 @@
+requests>=2.31
+anthropic>=0.40
+openai>=1.50
+pytest>=8.0
+PyYAML>=6.0
+mlx-vlm>=0.7.3

@@ -1,0 +1,24 @@
+model: ./qwen27b-mlx
+train: true
+data: ./experiments/mlx_checkpointing/data_smoke_4096
+adapter_path: ./experiments/mlx_checkpointing/adapters_smoke_4096
+fine_tune_type: lora
+optimizer: adamw
+iters: 10
+batch_size: 1
+grad_accumulation_steps: 1
+num_layers: 8
+max_seq_length: 4096
+grad_checkpoint: true
+learning_rate: 1.0e-5
+lora_parameters:
+  rank: 16
+  scale: 32.0
+  dropout: 0.0
+mask_prompt: true
+save_every: 5
+steps_per_report: 1
+steps_per_eval: 10
+val_batches: 2
+clear_cache_threshold: 0
+seed: 0

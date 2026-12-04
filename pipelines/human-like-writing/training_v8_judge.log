@@ -1,0 +1,37 @@
+candidate     n            footers     repeated_tails      complete_rate mean_marker_recall  mean_length_ratio     high_copy_rate  verdict
+0001652     100          0.000  ok          0.000  ok          1.000  ok          0.972  ok          0.969  ok          0.530  --  PASS
+0003304     100          0.000  ok          0.000  ok          1.000  ok          0.976  ok          0.968  ok          0.560  --  PASS
+0009912     100          0.000  ok          0.000  ok          0.980  ok          0.973  ok          0.960  ok          0.510  --  PASS
+base        100          0.000  ok          0.000  ok          1.000  ok          0.940  ok          0.962  ok          0.290  --  (control)
+survivors: ['0001652', '0003304', '0009912']
+600 judge calls total, 600 uncached; projected ~1.12M in / ~0.30M out tokens = $3.92 on gemini-3.6-flash
+job failed: 0431de9d84183608752a1bc2dc16100537530901__chunk0001|0003304|0001652 Expecting ',' delimiter: line 5 column 135 (char 183)
+25/600 judged
+50/600 judged
+75/600 judged
+100/600 judged
+125/600 judged
+150/600 judged
+job failed: bf921c8c1519a8c864088b5c283daf076a065269__chunk0001|0001652|0003304 Expecting ',' delimiter: line 1 column 305 (char 304)
+175/600 judged
+200/600 judged
+job failed: 13d6ee2dae0454dad8c148c3d7fa38d74533cb95__chunk0001|0009912|0001652 Expecting ',' delimiter: line 1 column 654 (char 653)
+225/600 judged
+250/600 judged
+275/600 judged
+job failed: 52c4b9e8b6667a775aee59205c6959078a3ca1a0__chunk0000|0001652|0009912 Expecting ',' delimiter: line 1 column 456 (char 455)
+300/600 judged
+325/600 judged
+350/600 judged
+job failed: bf921c8c1519a8c864088b5c283daf076a065269__chunk0001|0009912|0001652 Expecting ',' delimiter: line 1 column 261 (char 260)
+375/600 judged
+400/600 judged
+425/600 judged
+450/600 judged
+475/600 judged
+500/600 judged
+525/600 judged
+550/600 judged
+575/600 judged
+600/600 judged
+EXITCODE:0

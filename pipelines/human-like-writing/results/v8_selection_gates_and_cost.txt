@@ -1,0 +1,16 @@
+=== gates Mon Oct 19 00:39:56 PDT 2026 ===
+candidate     n            footers     repeated_tails      complete_rate mean_marker_recall  mean_length_ratio     high_copy_rate  verdict
+0001652     100          0.000  ok          2.000  XX          0.980  ok          0.963  XX          0.996  ok          0.530  XX  FAIL
+0003304     100          0.000  ok          2.000  XX          0.980  ok          0.966  XX          1.185  XX          0.560  XX  FAIL
+0009912     100          1.000  XX          1.000  XX          0.980  ok          0.970  XX          1.094  ok          0.510  XX  FAIL
+base        100          0.000  ok          0.000  ok          1.000  ok          0.940  XX          0.962  ok          0.290  ok  (control)
+survivors: []
+=== judge dry-run (no paid calls) ===
+candidate     n            footers     repeated_tails      complete_rate mean_marker_recall  mean_length_ratio     high_copy_rate  verdict
+0001652     100          0.000  ok          2.000  XX          0.980  ok          0.963  XX          0.996  ok          0.530  XX  FAIL
+0003304     100          0.000  ok          2.000  XX          0.980  ok          0.966  XX          1.185  XX          0.560  XX  FAIL
+0009912     100          1.000  XX          1.000  XX          0.980  ok          0.970  XX          1.094  ok          0.510  XX  FAIL
+base        100          0.000  ok          0.000  ok          1.000  ok          0.940  XX          0.962  ok          0.290  ok  (control)
+survivors: []
+need at least 2 gate survivors to judge
+=== done Mon Oct 19 00:39:57 PDT 2026 ===

@@ -1,0 +1,259 @@
+Running: adapters_v4_final_2e5 -> v8_legacy_v4
+1/24 b956e17edf61f4493ab4b6a55a9e00e85fb7d2eb__chunk0004 1795 chars
+2/24 71e2a465ad4403524f3359e4221a628e5d6969d6__chunk0002 2325 chars
+3/24 8549c9bae9aca4ce3e353f4e69a529a2754e0bcc__chunk0012 2694 chars
+4/24 734f0a580705bc3b0ef7eb730b3ce24499ce5cbd__chunk0004 2187 chars
+5/24 3950e40c57566aa3f80f785173f635211db92763__chunk0002 2131 chars
+6/24 cbb3134fa8d065f999bbf2b675600ed1002114e5__chunk0010 2296 chars
+7/24 62fece15579925ce0ee4c9547fb28073eb501af3__chunk0000 1589 chars
+8/24 a57f09bd68feed40a66117557a9fa1de3fe3844b__chunk0001 1448 chars
+9/24 ed5f4af8c6932022e4fa21a2bb689e2db4a9116d__chunk0002 2738 chars
+10/24 1ad5af15d41ea2afd062017a4d6a598af566be19__chunk0001 3302 chars
+11/24 500b040fd759e55f1b3b88aba5c8866380858c2b__chunk0000 2056 chars
+12/24 b08628713e5de984001a529b7182cdb541468da6__chunk0001 1730 chars
+13/24 21c24faacb9502473e4d330c7bbe9860be8b8a57__chunk0000 1126 chars
+14/24 84f236d05632154653d7ce524634bf538341836d__chunk0001 2326 chars
+15/24 e2a4ad87ef9a9ca005edf4c7725a0ab69fa8c2ac__chunk0002 2833 chars
+16/24 041d5824d98ef115c65b83fa84824ac45f90a161__chunk0001 2077 chars
+17/24 014033ee2df6da3c2f0a887a41fc6896a7fdbfe4__chunk0005 2432 chars
+18/24 4254603e8be08f1eae3b214e7537820eeb607164__chunk0002 2419 chars
+19/24 73688d143dabd71ec7b9d86a2de923ee7db5e38e__chunk0000 2222 chars
+20/24 9dc03fe85bc9b58ba57382e099ac62ce8e5724d1__chunk0001 3911 chars
+21/24 84f236d05632154653d7ce524634bf538341836d__chunk0000 3014 chars
+22/24 28f42308bcc6ea2906d3fe52bc5437f8cb93297e__chunk0005 2642 chars
+23/24 2548276cdc84e4aaf2db82278e936fcce84c9d0d__chunk0004 2815 chars
+24/24 58e0df2962d5f2a4a55f50d8044c622c8df5a43d__chunk0000 2581 chars
+{
+  "tag": "v8_legacy_v4",
+  "adapter": "adapters_v4_final_2e5",
+  "limit": 24,
+  "system_prompt": "Rewrite the following AI-generated text to sound naturally human-written. Preserve its meaning, facts, names, numbers, point of view, and intent. Do not add new claims or commentary. Return only the rewritten text.",
+  "mean_marker_recall": 0.9701465201465201,
+  "complete_outputs": 22,
+  "footers": 0,
+  "repeated_tails": 0,
+  "high_copy_outputs": 14,
+  "mean_length_ratio": 1.1368949127921242
+}
+Running: adapters_v5_ckpt250 -> v8_legacy_v5_250
+1/24 b956e17edf61f4493ab4b6a55a9e00e85fb7d2eb__chunk0004 1780 chars
+2/24 71e2a465ad4403524f3359e4221a628e5d6969d6__chunk0002 1917 chars
+3/24 8549c9bae9aca4ce3e353f4e69a529a2754e0bcc__chunk0012 2603 chars
+4/24 734f0a580705bc3b0ef7eb730b3ce24499ce5cbd__chunk0004 7525 chars
+5/24 3950e40c57566aa3f80f785173f635211db92763__chunk0002 2212 chars
+6/24 cbb3134fa8d065f999bbf2b675600ed1002114e5__chunk0010 2333 chars
+7/24 62fece15579925ce0ee4c9547fb28073eb501af3__chunk0000 1398 chars
+8/24 a57f09bd68feed40a66117557a9fa1de3fe3844b__chunk0001 1456 chars
+9/24 ed5f4af8c6932022e4fa21a2bb689e2db4a9116d__chunk0002 2741 chars
+10/24 1ad5af15d41ea2afd062017a4d6a598af566be19__chunk0001 3313 chars
+11/24 500b040fd759e55f1b3b88aba5c8866380858c2b__chunk0000 2142 chars
+12/24 b08628713e5de984001a529b7182cdb541468da6__chunk0001 1914 chars
+13/24 21c24faacb9502473e4d330c7bbe9860be8b8a57__chunk0000 1227 chars
+14/24 84f236d05632154653d7ce524634bf538341836d__chunk0001 2194 chars
+15/24 e2a4ad87ef9a9ca005edf4c7725a0ab69fa8c2ac__chunk0002 2834 chars
+16/24 041d5824d98ef115c65b83fa84824ac45f90a161__chunk0001 1809 chars
+17/24 014033ee2df6da3c2f0a887a41fc6896a7fdbfe4__chunk0005 2389 chars
+18/24 4254603e8be08f1eae3b214e7537820eeb607164__chunk0002 2373 chars
+19/24 73688d143dabd71ec7b9d86a2de923ee7db5e38e__chunk0000 2016 chars
+20/24 9dc03fe85bc9b58ba57382e099ac62ce8e5724d1__chunk0001 714 chars
+21/24 84f236d05632154653d7ce524634bf538341836d__chunk0000 7937 chars
+22/24 28f42308bcc6ea2906d3fe52bc5437f8cb93297e__chunk0005 2528 chars
+23/24 2548276cdc84e4aaf2db82278e936fcce84c9d0d__chunk0004 2765 chars
+24/24 58e0df2962d5f2a4a55f50d8044c622c8df5a43d__chunk0000 6549 chars
+{
+  "tag": "v8_legacy_v5_250",
+  "adapter": "adapters_v5_ckpt250",
+  "limit": 24,
+  "system_prompt": "Rewrite the following AI-generated text to sound naturally human-written. Preserve its meaning, facts, names, numbers, point of view, and intent. Do not add new claims or commentary. Return only the rewritten text.",
+  "mean_marker_recall": 0.9773809523809524,
+  "complete_outputs": 20,
+  "footers": 0,
+  "repeated_tails": 0,
+  "high_copy_outputs": 13,
+  "mean_length_ratio": 1.1867638371670113
+}
+Running: adapters_v6_ckpt250 -> v8_legacy_v6_250
+1/24 b956e17edf61f4493ab4b6a55a9e00e85fb7d2eb__chunk0004 1872 chars
+2/24 71e2a465ad4403524f3359e4221a628e5d6969d6__chunk0002 7663 chars
+3/24 8549c9bae9aca4ce3e353f4e69a529a2754e0bcc__chunk0012 2596 chars
+4/24 734f0a580705bc3b0ef7eb730b3ce24499ce5cbd__chunk0004 2192 chars
+5/24 3950e40c57566aa3f80f785173f635211db92763__chunk0002 1960 chars
+6/24 cbb3134fa8d065f999bbf2b675600ed1002114e5__chunk0010 2335 chars
+7/24 62fece15579925ce0ee4c9547fb28073eb501af3__chunk0000 1325 chars
+8/24 a57f09bd68feed40a66117557a9fa1de3fe3844b__chunk0001 1567 chars
+9/24 ed5f4af8c6932022e4fa21a2bb689e2db4a9116d__chunk0002 7057 chars
+10/24 1ad5af15d41ea2afd062017a4d6a598af566be19__chunk0001 3293 chars
+11/24 500b040fd759e55f1b3b88aba5c8866380858c2b__chunk0000 2061 chars
+12/24 b08628713e5de984001a529b7182cdb541468da6__chunk0001 1816 chars
+13/24 21c24faacb9502473e4d330c7bbe9860be8b8a57__chunk0000 6213 chars
+14/24 84f236d05632154653d7ce524634bf538341836d__chunk0001 2230 chars
+15/24 e2a4ad87ef9a9ca005edf4c7725a0ab69fa8c2ac__chunk0002 2801 chars
+16/24 041d5824d98ef115c65b83fa84824ac45f90a161__chunk0001 7442 chars
+17/24 014033ee2df6da3c2f0a887a41fc6896a7fdbfe4__chunk0005 2372 chars
+18/24 4254603e8be08f1eae3b214e7537820eeb607164__chunk0002 2451 chars
+19/24 73688d143dabd71ec7b9d86a2de923ee7db5e38e__chunk0000 7337 chars
+20/24 9dc03fe85bc9b58ba57382e099ac62ce8e5724d1__chunk0001 3826 chars
+21/24 84f236d05632154653d7ce524634bf538341836d__chunk0000 2946 chars
+22/24 28f42308bcc6ea2906d3fe52bc5437f8cb93297e__chunk0005 2500 chars
+23/24 2548276cdc84e4aaf2db82278e936fcce84c9d0d__chunk0004 2840 chars
+24/24 58e0df2962d5f2a4a55f50d8044c622c8df5a43d__chunk0000 2684 chars
+{
+  "tag": "v8_legacy_v6_250",
+  "adapter": "adapters_v6_ckpt250",
+  "limit": 24,
+  "system_prompt": "Rewrite the following AI-generated text to sound naturally human-written. Preserve its meaning, facts, names, numbers, point of view, and intent. Do not add new claims or commentary. Return only the rewritten text.",
+  "mean_marker_recall": 0.9940476190476191,
+  "complete_outputs": 12,
+  "footers": 5,
+  "repeated_tails": 0,
+  "high_copy_outputs": 19,
+  "mean_length_ratio": 1.6644429127454348
+}
+Running: adapters_v6_ckpt500 -> v8_legacy_v6_500
+1/24 b956e17edf61f4493ab4b6a55a9e00e85fb7d2eb__chunk0004 1728 chars
+2/24 71e2a465ad4403524f3359e4221a628e5d6969d6__chunk0002 5633 chars
+3/24 8549c9bae9aca4ce3e353f4e69a529a2754e0bcc__chunk0012 2510 chars
+4/24 734f0a580705bc3b0ef7eb730b3ce24499ce5cbd__chunk0004 2184 chars
+5/24 3950e40c57566aa3f80f785173f635211db92763__chunk0002 2244 chars
+6/24 cbb3134fa8d065f999bbf2b675600ed1002114e5__chunk0010 2264 chars
+7/24 62fece15579925ce0ee4c9547fb28073eb501af3__chunk0000 1459 chars
+8/24 a57f09bd68feed40a66117557a9fa1de3fe3844b__chunk0001 1693 chars
+9/24 ed5f4af8c6932022e4fa21a2bb689e2db4a9116d__chunk0002 2678 chars
+10/24 1ad5af15d41ea2afd062017a4d6a598af566be19__chunk0001 3174 chars
+11/24 500b040fd759e55f1b3b88aba5c8866380858c2b__chunk0000 2069 chars
+12/24 b08628713e5de984001a529b7182cdb541468da6__chunk0001 6066 chars
+13/24 21c24faacb9502473e4d330c7bbe9860be8b8a57__chunk0000 1155 chars
+14/24 84f236d05632154653d7ce524634bf538341836d__chunk0001 2343 chars
+15/24 e2a4ad87ef9a9ca005edf4c7725a0ab69fa8c2ac__chunk0002 2823 chars
+16/24 041d5824d98ef115c65b83fa84824ac45f90a161__chunk0001 6803 chars
+17/24 014033ee2df6da3c2f0a887a41fc6896a7fdbfe4__chunk0005 2326 chars
+18/24 4254603e8be08f1eae3b214e7537820eeb607164__chunk0002 2335 chars
+19/24 73688d143dabd71ec7b9d86a2de923ee7db5e38e__chunk0000 2134 chars
+20/24 9dc03fe85bc9b58ba57382e099ac62ce8e5724d1__chunk0001 802 chars
+21/24 84f236d05632154653d7ce524634bf538341836d__chunk0000 2968 chars
+22/24 28f42308bcc6ea2906d3fe52bc5437f8cb93297e__chunk0005 2577 chars
+23/24 2548276cdc84e4aaf2db82278e936fcce84c9d0d__chunk0004 2801 chars
+24/24 58e0df2962d5f2a4a55f50d8044c622c8df5a43d__chunk0000 2691 chars
+{
+  "tag": "v8_legacy_v6_500",
+  "adapter": "adapters_v6_ckpt500",
+  "limit": 24,
+  "system_prompt": "Rewrite the following AI-generated text to sound naturally human-written. Preserve its meaning, facts, names, numbers, point of view, and intent. Do not add new claims or commentary. Return only the rewritten text.",
+  "mean_marker_recall": 0.9271825396825397,
+  "complete_outputs": 21,
+  "footers": 0,
+  "repeated_tails": 0,
+  "high_copy_outputs": 17,
+  "mean_length_ratio": 1.2290666458440047
+}
+Running: adapters_v6_ckpt750 -> v8_legacy_v6_750
+1/24 b956e17edf61f4493ab4b6a55a9e00e85fb7d2eb__chunk0004 1845 chars
+2/24 71e2a465ad4403524f3359e4221a628e5d6969d6__chunk0002 2075 chars
+3/24 8549c9bae9aca4ce3e353f4e69a529a2754e0bcc__chunk0012 2463 chars
+4/24 734f0a580705bc3b0ef7eb730b3ce24499ce5cbd__chunk0004 2146 chars
+5/24 3950e40c57566aa3f80f785173f635211db92763__chunk0002 2077 chars
+6/24 cbb3134fa8d065f999bbf2b675600ed1002114e5__chunk0010 2266 chars
+7/24 62fece15579925ce0ee4c9547fb28073eb501af3__chunk0000 1628 chars
+8/24 a57f09bd68feed40a66117557a9fa1de3fe3844b__chunk0001 1529 chars
+9/24 ed5f4af8c6932022e4fa21a2bb689e2db4a9116d__chunk0002 2684 chars
+10/24 1ad5af15d41ea2afd062017a4d6a598af566be19__chunk0001 3347 chars
+11/24 500b040fd759e55f1b3b88aba5c8866380858c2b__chunk0000 2079 chars
+12/24 b08628713e5de984001a529b7182cdb541468da6__chunk0001 1792 chars
+13/24 21c24faacb9502473e4d330c7bbe9860be8b8a57__chunk0000 1150 chars
+14/24 84f236d05632154653d7ce524634bf538341836d__chunk0001 2331 chars
+15/24 e2a4ad87ef9a9ca005edf4c7725a0ab69fa8c2ac__chunk0002 2814 chars
+16/24 041d5824d98ef115c65b83fa84824ac45f90a161__chunk0001 2014 chars
+17/24 014033ee2df6da3c2f0a887a41fc6896a7fdbfe4__chunk0005 2335 chars
+18/24 4254603e8be08f1eae3b214e7537820eeb607164__chunk0002 2480 chars
+19/24 73688d143dabd71ec7b9d86a2de923ee7db5e38e__chunk0000 2228 chars
+20/24 9dc03fe85bc9b58ba57382e099ac62ce8e5724d1__chunk0001 816 chars
+21/24 84f236d05632154653d7ce524634bf538341836d__chunk0000 2990 chars
+22/24 28f42308bcc6ea2906d3fe52bc5437f8cb93297e__chunk0005 2610 chars
+23/24 2548276cdc84e4aaf2db82278e936fcce84c9d0d__chunk0004 2862 chars
+24/24 58e0df2962d5f2a4a55f50d8044c622c8df5a43d__chunk0000 2681 chars
+{
+  "tag": "v8_legacy_v6_750",
+  "adapter": "adapters_v6_ckpt750",
+  "limit": 24,
+  "system_prompt": "Rewrite the following AI-generated text to sound naturally human-written. Preserve its meaning, facts, names, numbers, point of view, and intent. Do not add new claims or commentary. Return only the rewritten text.",
+  "mean_marker_recall": 1.0,
+  "complete_outputs": 23,
+  "footers": 0,
+  "repeated_tails": 0,
+  "high_copy_outputs": 17,
+  "mean_length_ratio": 0.9742951824408007
+}
+Running: adapters_v6_ckpt1000 -> v8_legacy_v6_1000
+1/24 b956e17edf61f4493ab4b6a55a9e00e85fb7d2eb__chunk0004 1835 chars
+2/24 71e2a465ad4403524f3359e4221a628e5d6969d6__chunk0002 2165 chars
+3/24 8549c9bae9aca4ce3e353f4e69a529a2754e0bcc__chunk0012 2541 chars
+4/24 734f0a580705bc3b0ef7eb730b3ce24499ce5cbd__chunk0004 2177 chars
+5/24 3950e40c57566aa3f80f785173f635211db92763__chunk0002 2366 chars
+6/24 cbb3134fa8d065f999bbf2b675600ed1002114e5__chunk0010 2299 chars
+7/24 62fece15579925ce0ee4c9547fb28073eb501af3__chunk0000 1087 chars
+8/24 a57f09bd68feed40a66117557a9fa1de3fe3844b__chunk0001 1681 chars
+9/24 ed5f4af8c6932022e4fa21a2bb689e2db4a9116d__chunk0002 2628 chars
+10/24 1ad5af15d41ea2afd062017a4d6a598af566be19__chunk0001 3359 chars
+11/24 500b040fd759e55f1b3b88aba5c8866380858c2b__chunk0000 2049 chars
+12/24 b08628713e5de984001a529b7182cdb541468da6__chunk0001 1801 chars
+13/24 21c24faacb9502473e4d330c7bbe9860be8b8a57__chunk0000 1186 chars
+14/24 84f236d05632154653d7ce524634bf538341836d__chunk0001 2282 chars
+15/24 e2a4ad87ef9a9ca005edf4c7725a0ab69fa8c2ac__chunk0002 2795 chars
+16/24 041d5824d98ef115c65b83fa84824ac45f90a161__chunk0001 2045 chars
+17/24 014033ee2df6da3c2f0a887a41fc6896a7fdbfe4__chunk0005 2410 chars
+18/24 4254603e8be08f1eae3b214e7537820eeb607164__chunk0002 2597 chars
+19/24 73688d143dabd71ec7b9d86a2de923ee7db5e38e__chunk0000 2133 chars
+20/24 9dc03fe85bc9b58ba57382e099ac62ce8e5724d1__chunk0001 816 chars
+21/24 84f236d05632154653d7ce524634bf538341836d__chunk0000 2955 chars
+22/24 28f42308bcc6ea2906d3fe52bc5437f8cb93297e__chunk0005 2593 chars
+23/24 2548276cdc84e4aaf2db82278e936fcce84c9d0d__chunk0004 2754 chars
+24/24 58e0df2962d5f2a4a55f50d8044c622c8df5a43d__chunk0000 2674 chars
+{
+  "tag": "v8_legacy_v6_1000",
+  "adapter": "adapters_v6_ckpt1000",
+  "limit": 24,
+  "system_prompt": "Rewrite the following AI-generated text to sound naturally human-written. Preserve its meaning, facts, names, numbers, point of view, and intent. Do not add new claims or commentary. Return only the rewritten text.",
+  "mean_marker_recall": 0.9940476190476191,
+  "complete_outputs": 23,
+  "footers": 0,
+  "repeated_tails": 0,
+  "high_copy_outputs": 17,
+  "mean_length_ratio": 0.9730195911138274
+}
+Running: adapters_v6_ckpt1250 -> v8_legacy_v6_1250
+1/24 b956e17edf61f4493ab4b6a55a9e00e85fb7d2eb__chunk0004 1890 chars
+2/24 71e2a465ad4403524f3359e4221a628e5d6969d6__chunk0002 2058 chars
+3/24 8549c9bae9aca4ce3e353f4e69a529a2754e0bcc__chunk0012 2532 chars
+4/24 734f0a580705bc3b0ef7eb730b3ce24499ce5cbd__chunk0004 2153 chars
+5/24 3950e40c57566aa3f80f785173f635211db92763__chunk0002 2259 chars
+6/24 cbb3134fa8d065f999bbf2b675600ed1002114e5__chunk0010 2313 chars
+7/24 62fece15579925ce0ee4c9547fb28073eb501af3__chunk0000 1310 chars
+8/24 a57f09bd68feed40a66117557a9fa1de3fe3844b__chunk0001 1648 chars
+9/24 ed5f4af8c6932022e4fa21a2bb689e2db4a9116d__chunk0002 2565 chars
+10/24 1ad5af15d41ea2afd062017a4d6a598af566be19__chunk0001 3346 chars
+11/24 500b040fd759e55f1b3b88aba5c8866380858c2b__chunk0000 2236 chars
+12/24 b08628713e5de984001a529b7182cdb541468da6__chunk0001 1802 chars
+13/24 21c24faacb9502473e4d330c7bbe9860be8b8a57__chunk0000 1212 chars
+14/24 84f236d05632154653d7ce524634bf538341836d__chunk0001 2040 chars
+15/24 e2a4ad87ef9a9ca005edf4c7725a0ab69fa8c2ac__chunk0002 2813 chars
+16/24 041d5824d98ef115c65b83fa84824ac45f90a161__chunk0001 2057 chars
+17/24 014033ee2df6da3c2f0a887a41fc6896a7fdbfe4__chunk0005 2331 chars
+18/24 4254603e8be08f1eae3b214e7537820eeb607164__chunk0002 2364 chars
+19/24 73688d143dabd71ec7b9d86a2de923ee7db5e38e__chunk0000 2131 chars
+20/24 9dc03fe85bc9b58ba57382e099ac62ce8e5724d1__chunk0001 802 chars
+21/24 84f236d05632154653d7ce524634bf538341836d__chunk0000 2989 chars
+22/24 28f42308bcc6ea2906d3fe52bc5437f8cb93297e__chunk0005 2638 chars
+23/24 2548276cdc84e4aaf2db82278e936fcce84c9d0d__chunk0004 2860 chars
+24/24 58e0df2962d5f2a4a55f50d8044c622c8df5a43d__chunk0000 2696 chars
+{
+  "tag": "v8_legacy_v6_1250",
+  "adapter": "adapters_v6_ckpt1250",
+  "limit": 24,
+  "system_prompt": "Rewrite the following AI-generated text to sound naturally human-written. Preserve its meaning, facts, names, numbers, point of view, and intent. Do not add new claims or commentary. Return only the rewritten text.",
+  "mean_marker_recall": 0.980952380952381,
+  "complete_outputs": 23,
+  "footers": 0,
+  "repeated_tails": 0,
+  "high_copy_outputs": 16,
+  "mean_length_ratio": 0.9713004676572877
+}

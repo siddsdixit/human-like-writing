@@ -1,0 +1,205 @@
+{
+  "method": "Lightweight stylometry against the matched 24 human references; lower mean_absolute_z and higher overlap are closer.",
+  "records": [
+    {
+      "tag": "v8_0001652",
+      "samples": 24,
+      "truncate_words": 100,
+      "informative_features": [
+        "avg_sentence_len",
+        "sentence_len_stdev",
+        "avg_word_len",
+        "type_token_ratio",
+        "hapax_ratio",
+        "function_word_rate",
+        "comma_rate",
+        "em_dash_rate",
+        "exclamation_rate",
+        "semicolon_rate"
+      ],
+      "mean_feature_overlap_within_1sd": 8,
+      "max_feature_overlap": 10,
+      "mean_absolute_z": 0.6770385165181682
+    },
+    {
+      "tag": "v8_0003304",
+      "samples": 24,
+      "truncate_words": 100,
+      "informative_features": [
+        "avg_sentence_len",
+        "sentence_len_stdev",
+        "avg_word_len",
+        "type_token_ratio",
+        "hapax_ratio",
+        "function_word_rate",
+        "comma_rate",
+        "em_dash_rate",
+        "exclamation_rate",
+        "semicolon_rate"
+      ],
+      "mean_feature_overlap_within_1sd": 7.916666666666667,
+      "max_feature_overlap": 10,
+      "mean_absolute_z": 0.7061894163710766
+    },
+    {
+      "tag": "v8_0004956",
+      "samples": 24,
+      "truncate_words": 100,
+      "informative_features": [
+        "avg_sentence_len",
+        "sentence_len_stdev",
+        "avg_word_len",
+        "type_token_ratio",
+        "hapax_ratio",
+        "function_word_rate",
+        "comma_rate",
+        "em_dash_rate",
+        "exclamation_rate",
+        "semicolon_rate"
+      ],
+      "mean_feature_overlap_within_1sd": 7.75,
+      "max_feature_overlap": 10,
+      "mean_absolute_z": 0.6961092870423795
+    },
+    {
+      "tag": "v8_0006608",
+      "samples": 24,
+      "truncate_words": 100,
+      "informative_features": [
+        "avg_sentence_len",
+        "sentence_len_stdev",
+        "avg_word_len",
+        "type_token_ratio",
+        "hapax_ratio",
+        "function_word_rate",
+        "comma_rate",
+        "em_dash_rate",
+        "exclamation_rate",
+        "semicolon_rate"
+      ],
+      "mean_feature_overlap_within_1sd": 7.708333333333333,
+      "max_feature_overlap": 10,
+      "mean_absolute_z": 0.7196017305458539
+    },
+    {
+      "tag": "v8_0008260",
+      "samples": 24,
+      "truncate_words": 100,
+      "informative_features": [
+        "avg_sentence_len",
+        "sentence_len_stdev",
+        "avg_word_len",
+        "type_token_ratio",
+        "hapax_ratio",
+        "function_word_rate",
+        "comma_rate",
+        "em_dash_rate",
+        "exclamation_rate",
+        "semicolon_rate"
+      ],
+      "mean_feature_overlap_within_1sd": 7.916666666666667,
+      "max_feature_overlap": 10,
+      "mean_absolute_z": 0.688632584633362
+    },
+    {
+      "tag": "v8_0009912",
+      "samples": 24,
+      "truncate_words": 100,
+      "informative_features": [
+        "avg_sentence_len",
+        "sentence_len_stdev",
+        "avg_word_len",
+        "type_token_ratio",
+        "hapax_ratio",
+        "function_word_rate",
+        "comma_rate",
+        "em_dash_rate",
+        "exclamation_rate",
+        "semicolon_rate"
+      ],
+      "mean_feature_overlap_within_1sd": 8.125,
+      "max_feature_overlap": 10,
+      "mean_absolute_z": 0.6935481385060911
+    },
+    {
+      "tag": "v8_0011564",
+      "samples": 24,
+      "truncate_words": 100,
+      "informative_features": [
+        "avg_sentence_len",
+        "sentence_len_stdev",
+        "avg_word_len",
+        "type_token_ratio",
+        "hapax_ratio",
+        "function_word_rate",
+        "comma_rate",
+        "em_dash_rate",
+        "exclamation_rate",
+        "semicolon_rate"
+      ],
+      "mean_feature_overlap_within_1sd": 7.958333333333333,
+      "max_feature_overlap": 10,
+      "mean_absolute_z": 0.7184675929671616
+    },
+    {
+      "tag": "v8_0013216",
+      "samples": 24,
+      "truncate_words": 100,
+      "informative_features": [
+        "avg_sentence_len",
+        "sentence_len_stdev",
+        "avg_word_len",
+        "type_token_ratio",
+        "hapax_ratio",
+        "function_word_rate",
+        "comma_rate",
+        "em_dash_rate",
+        "exclamation_rate",
+        "semicolon_rate"
+      ],
+      "mean_feature_overlap_within_1sd": 7.958333333333333,
+      "max_feature_overlap": 10,
+      "mean_absolute_z": 0.6427527880292183
+    },
+    {
+      "tag": "v8_adapters",
+      "samples": 24,
+      "truncate_words": 100,
+      "informative_features": [
+        "avg_sentence_len",
+        "sentence_len_stdev",
+        "avg_word_len",
+        "type_token_ratio",
+        "hapax_ratio",
+        "function_word_rate",
+        "comma_rate",
+        "em_dash_rate",
+        "exclamation_rate",
+        "semicolon_rate"
+      ],
+      "mean_feature_overlap_within_1sd": 8.25,
+      "max_feature_overlap": 10,
+      "mean_absolute_z": 0.6483172785039754
+    },
+    {
+      "tag": "v8_base",
+      "samples": 24,
+      "truncate_words": 100,
+      "informative_features": [
+        "avg_sentence_len",
+        "sentence_len_stdev",
+        "avg_word_len",
+        "type_token_ratio",
+        "hapax_ratio",
+        "function_word_rate",
+        "comma_rate",
+        "em_dash_rate",
+        "exclamation_rate",
+        "semicolon_rate"
+      ],
+      "mean_feature_overlap_within_1sd": 7.166666666666667,
+      "max_feature_overlap": 10,
+      "mean_absolute_z": 0.8172659346748954
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+model: ./qwen27b-mlx
+train: true
+data: ./mlx_data_v4_fits
+adapter_path: ./adapters_v6
+
+fine_tune_type: lora
+optimizer: adamw
+
+iters: 2000
+batch_size: 1
+grad_accumulation_steps: 1
+num_layers: 8
+max_seq_length: 1024
+grad_checkpoint: true
+
+learning_rate: 1.0e-4
+lr_schedule:
+  name: cosine_decay
+  arguments: [1.0e-4, 2000, 1.0e-5]
+  warmup: 100
+  warmup_init: 1.0e-6
+
+lora_parameters:
+  rank: 16
+  scale: 32.0
+  dropout: 0.0
+
+mask_prompt: true
+
+save_every: 250
+steps_per_report: 10
+steps_per_eval: 250
+val_batches: 150
+seed: 0

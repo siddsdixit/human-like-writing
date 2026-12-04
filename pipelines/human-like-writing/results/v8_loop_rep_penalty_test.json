@@ -1,0 +1,128 @@
+{
+  "0001652|52c4b9e8b6667a775aee59205c6959078a3ca1a0__chunk0000": {
+    "before_loop": true,
+    "before_recall": 1.0,
+    "rp1.1": {
+      "loop": false,
+      "recall": 1.0,
+      "len_ratio": 0.98
+    },
+    "rp1.2": {
+      "loop": false,
+      "recall": 1.0,
+      "len_ratio": 0.98
+    }
+  },
+  "0001652|94fbfe09fef3ec75567ba5e98e5e73c37439668b__chunk0001": {
+    "before_loop": false,
+    "before_recall": 0.8333333333333334,
+    "rp1.1": {
+      "loop": false,
+      "recall": 0.8333333333333334,
+      "len_ratio": 0.83
+    },
+    "rp1.2": {
+      "loop": false,
+      "recall": 0.8333333333333334,
+      "len_ratio": 0.85
+    }
+  },
+  "0001652|f31a5a00b7b6be84d43b4942ef319814cae5a113__chunk0002": {
+    "before_loop": true,
+    "before_recall": 0.05,
+    "rp1.1": {
+      "loop": false,
+      "recall": 0.95,
+      "len_ratio": 1.01
+    },
+    "rp1.2": {
+      "loop": false,
+      "recall": 0.7,
+      "len_ratio": 1.23
+    }
+  },
+  "0003304|52c4b9e8b6667a775aee59205c6959078a3ca1a0__chunk0000": {
+    "before_loop": false,
+    "before_recall": 1.0,
+    "rp1.1": {
+      "loop": false,
+      "recall": 1.0,
+      "len_ratio": 0.98
+    },
+    "rp1.2": {
+      "loop": false,
+      "recall": 1.0,
+      "len_ratio": 1.14
+    }
+  },
+  "0003304|94fbfe09fef3ec75567ba5e98e5e73c37439668b__chunk0001": {
+    "before_loop": true,
+    "before_recall": 0.8333333333333334,
+    "rp1.1": {
+      "loop": false,
+      "recall": 0.8333333333333334,
+      "len_ratio": 0.86
+    },
+    "rp1.2": {
+      "loop": false,
+      "recall": 0.8333333333333334,
+      "len_ratio": 0.82
+    }
+  },
+  "0003304|f31a5a00b7b6be84d43b4942ef319814cae5a113__chunk0002": {
+    "before_loop": true,
+    "before_recall": 0.05,
+    "rp1.1": {
+      "loop": false,
+      "recall": 0.95,
+      "len_ratio": 0.95
+    },
+    "rp1.2": {
+      "loop": false,
+      "recall": 0.5,
+      "len_ratio": 1.35
+    }
+  },
+  "0009912|52c4b9e8b6667a775aee59205c6959078a3ca1a0__chunk0000": {
+    "before_loop": false,
+    "before_recall": 1.0,
+    "rp1.1": {
+      "loop": false,
+      "recall": 1.0,
+      "len_ratio": 0.96
+    },
+    "rp1.2": {
+      "loop": false,
+      "recall": 1.0,
+      "len_ratio": 1.16
+    }
+  },
+  "0009912|94fbfe09fef3ec75567ba5e98e5e73c37439668b__chunk0001": {
+    "before_loop": true,
+    "before_recall": 0.5,
+    "rp1.1": {
+      "loop": false,
+      "recall": 0.8333333333333334,
+      "len_ratio": 0.67
+    },
+    "rp1.2": {
+      "loop": false,
+      "recall": 0.8333333333333334,
+      "len_ratio": 0.9
+    }
+  },
+  "0009912|f31a5a00b7b6be84d43b4942ef319814cae5a113__chunk0002": {
+    "before_loop": false,
+    "before_recall": 0.95,
+    "rp1.1": {
+      "loop": false,
+      "recall": 0.95,
+      "len_ratio": 1.03
+    },
+    "rp1.2": {
+      "loop": false,
+      "recall": 0.65,
+      "len_ratio": 1.06
+    }
+  }
+}

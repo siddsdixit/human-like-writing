@@ -1,0 +1,30 @@
+model: ./qwen27b-mlx
+train: true
+data: ./mlx_data_v3
+adapter_path: ./adapters_v4_fullcorpus
+
+fine_tune_type: lora
+optimizer: adamw
+
+iters: 2000
+batch_size: 1
+grad_accumulation_steps: 4
+num_layers: 8
+max_seq_length: 1024
+grad_checkpoint: true
+
+learning_rate: 2.0e-5
+lr_schedule: null
+
+lora_parameters:
+  rank: 16
+  scale: 32.0
+  dropout: 0.0
+
+mask_prompt: true
+
+save_every: 100
+steps_per_report: 10
+steps_per_eval: 200
+val_batches: 25
+seed: 0
